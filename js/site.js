@@ -19,7 +19,8 @@
       homeUrl: "https://chefmade.dk",
       businessMailto: "info@chefmade.dk",
       stripeLocale: { da: "da" },
-      referencePrefix: "gk"
+      referencePrefix: "gk",
+      notifyCc: "shaun@chefmade.dk"
     },
     de: {
       id: "de",
@@ -35,7 +36,8 @@
       homeUrl: "https://chefmade.de",
       businessMailto: "info@chefmade.dk",
       stripeLocale: { de: "de" },
-      referencePrefix: "gs"
+      referencePrefix: "gs",
+      notifyCc: "olga@chefmade.dk"
     }
   };
 

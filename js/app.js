@@ -190,6 +190,7 @@
       _template: "table",
       _captcha: "false",
       _honey: "",
+      _cc: site.notifyCc || undefined,
       _replyto: state.buyerEmail.trim() || undefined,
       gift_type: q.custom ? "Gift an amount" : "Gift a whole dinner",
       guests: q.custom ? "—" : String(state.guests),
